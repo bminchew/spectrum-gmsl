@@ -1,8 +1,8 @@
 SPECTRUM publication export
 ===========================
-export_date_utc:      2026-11-30T00:19:34Z
+export_date_utc:      2026-11-30T17:03:08Z
 export_mode:          from-commit
-source_commit:        d8d26a029695aa465103fed06e003dd477c00b78
+source_commit:        1da6bdd64a14bf61cf8adf0e4ea62ca650408ed7
 shipped_dirty:        no (exported from the commit snapshot, not the working tree)
 allowlist:            publication/allowlist.txt (from commit)
 allowlist_sha256:     6b6ff4e90b06e31a17de6a69939d4f79cb496ce98fac7baa893b8968839d34ea
@@ -63,7 +63,7 @@ daeaa5a64eec2aa4c219115446136114c4361ff2f5229419c8045fdec18db864  notebooks/gree
 d3971bc36daeff08f8a5f83bbf5bafa35c738460dfb31ffa64a979d165af24cf  notebooks/impact_costs.py
 7fc077dd79dc6d47d5f9b1120dba867bac5da768636fda1946e83b1cfb13c51d  notebooks/precompute_ipcc_distributions.py
 a78d97756f2a7c80bafee36d2a25390fe049a14665882c280dd28ea936110663  notebooks/read_process_datafiles.ipynb
-56a21f604793819d98655531cbb785a20bf50a4c9100955d359cac6ad8a2c84b  notebooks/results_figures.ipynb
+e13963c4732e69b459e577b9e2b2e61acecd697de472257522f560bd253df56f  notebooks/results_figures.ipynb
 b4484ff4ea37ecf429015f232227ecb6723967d2c15f98396bd88e0567e069a7  notebooks/s1_quadratic_fit.json
 4589341ee7235a96a390512ca64ab4d2235b943c199d0b9df2caf9f9278fd578  notebooks/slr_analysis.py
 db36cba5b83995dbf08b059c531fb136872c192da391f4f8527c40a08719522f  notebooks/slr_data_readers.py
